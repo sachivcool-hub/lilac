@@ -1969,7 +1969,7 @@ function Home({onNav}){
         <div className="hh-orb" style={{width:80,height:80,left:-14,top:-14,animationDelay:"2.2s"}}/>
         <div className="hh-orb" style={{width:60,height:60,left:"40%",top:"10%",animationDelay:"1s"}}/>
         <h2>Hello, Lilac 🌸</h2>
-        <p>tuff website11111 come back whenever you need it when you're sad, happy, bored, or just miss me.</p>
+        <p>MWAH MWAH WEBSITE FOR U LILAc come back whenever you need it when you're sad, happy, bored, or just miss me.</p>
       </div>
       <div className="ch-list" style={{marginTop:10}}>
         {S.map((s,idx)=>(
